@@ -12,7 +12,7 @@
 <tr>
 <td width="50%">
 
-[Live Demo](https://arzumammadova.vercel.app) 
+[Live Demo](https://arzu.vribbe.com) 
 
 
 
@@ -22,7 +22,7 @@
     <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="40" />
   </a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://instagram.com/justarzuui" target="_blank">
+  <a href="https://instagram.com/arzuuimammadova" target="_blank">
     <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="40" />
   </a>
 </p>
